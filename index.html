@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Mecânica Blue Star - Oficinas Mecânicas em Mogi Guaçu</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .hero {
+            background-image: linear-gradient(to bottom, #2c3e50, #3498db);
+            color: #fff;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        
+        .hero button {
+            background-color: #4CAF50;
+            color: #fff;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        
+        .hero button:hover {
+            background-color: #3e8e41;
+        }
+        
+        .sobre {
+            padding: 50px 0;
+        }
+        
+        .sobre h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        
+        .sobre p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        
+        .servicos {
+            padding: 50px 0;
+            background-color: #f7f7f7;
+        }
+        
+        .servicos h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        
+        .servicos ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .servicos li {
+            margin-bottom: 20px;
+        }
+        
+        .servicos li::before {
+            content: "\2022";
+            color: #4CAF50;
+            font-weight: bold;
+            display: inline-block;
+            width: 20px;
+            margin-left: -20px;
+        }
+        
+        .galeria {
+            padding: 50px 0;
+        }
+        
+        .galeria h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        
+        .galeria img {
+            width: 25%;
+            margin: 10px;
+            border-radius: 10px;
+        }
+        
+        .depoimentos {
+            padding: 50px 0;
+            background-color: #f7f7f7;
+        }
+        
+        .depoimentos h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        
+        .depoimentos blockquote {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        
+        .contato {
+            padding: 50px 0;
+        }
+        
+        .contato h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        
+        .contato p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        
+        .contato button {
+            background-color: #4CAF50;
+            color: #fff;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        
+        .contato button:hover {
+            background-color: #3e8e41;
+        }
+        
+        @media only screen and (max-width: 768px) {
+            .galeria img {
+                width: 50%;
+            }
+        }
+        
+        @media only screen and (max-width: 480px) {
+            .galeria img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="hero">
+            <h1>Auto Mecânica Blue Star</h1>
+            <p>Oficinas Mecânicas em Mogi Guaçu</p>
+            <button>Falar no WhatsApp</button>
+        </section>
+        <section class="sobre">
+            <h2>Sobre Nós</h2>
+            <p>A Auto Mecânica Blue Star é uma oficina mecânica especializada em reparos e manutenção de veículos. Nossa equipe de profissionais qualificados está sempre pronta para atender às suas necessidades.</p>
+        </section>
+        <section class="servicos">
+            <h2>Nossos Serviços</h2>
+            <ul>
+                <li>Reparo de motores</li>
+                <li>Reparo de transmissões</li>
+                <li>Reparo de freios</li>
+                <li>Manutenção preventiva</li>
+            </ul>
+        </section>
+        <section class="galeria">
+            <h2>Nossa Galeria</h2>
+            <img src="https://source.unsplash.com/600x400/?car-mechanic" alt="Oficina Mecânica">
+            <img src="https://source.unsplash.com/600x400/?car-repair" alt="Reparo de Carro">
+            <img src="https://source.unsplash.com/600x400/?mechanic-tools" alt="Ferramentas de Mecânica">
+            <img src="https://source.unsplash.com/600x400/?car-maintenance" alt="Manutenção de Carro">
+        </section>
+        <section class="depoimentos">
+            <h2>O que nossos clientes dizem</h2>
+            <blockquote>A Auto Mecânica Blue Star é uma oficina muito confiável. Eles fizeram um excelente trabalho no meu carro.</blockquote>
+            <blockquote>Eu estava procurando por uma oficina mecânica em Mogi Guaçu e encontrei a Auto Mecânica Blue Star. Eles são muito profissionais e fizeram um ótimo trabalho.</blockquote>
+        </section>
+        <section class="contato">
+            <h2>Contato</h2>
+            <p>Entre em contato conosco para saber mais sobre nossos serviços e como podemos ajudá-lo.</p>
+            <button>Falar no WhatsApp</button>
+        </section>
+    </div>
+</body>
+</html>
